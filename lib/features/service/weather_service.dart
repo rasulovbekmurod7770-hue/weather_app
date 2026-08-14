@@ -34,7 +34,10 @@ class WeatherService {
     );
 
     //convert the location into a list of placemark objects
-      List<Placemark> placemark =  await placemarkFromCoordinates(position.latitude, position.longitude);
+    List<Placemark> placemark = await Geocoding().placemarkFromCoordinates(
+      position.latitude,
+      position.longitude,
+    );
 
 
 
